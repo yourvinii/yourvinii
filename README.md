@@ -150,9 +150,9 @@ I value curiosity, discipline, adaptability and the willingness to learn from mi
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://myportfolio-amanyatan.onrender.com/">
+<!-- <a href="https://myportfolio-amanyatan.onrender.com/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+</a> -->
 
 <a href="mailto:vinayakmajhi2002@gmail.com">
 <img src="https://img.shields.io/badge/Email-fb5607?style=for-the-badge&logo=gmail&logoColor=white"/>
