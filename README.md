@@ -56,7 +56,7 @@ I value three things:
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,python,c++,html,css" />
+<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css" />
 </p>
 
 ### Frontend Development
